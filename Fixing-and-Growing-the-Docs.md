@@ -1,5 +1,3 @@
-# Fixing and Growing the Docs
-
 Found something small in the documentation that you think should be changed? Create an issue right here in the repo. Go to the **Issues** tab and click **New issue**.
 
 Want to contribute something to the documentation that's bigger than a bug report?
