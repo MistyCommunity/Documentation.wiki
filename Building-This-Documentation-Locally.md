@@ -1,5 +1,3 @@
-# Building This Documentation Locally
-
 Follow these steps to build the documentation locally:
 
 1. Use the **Clone or download** button here on the doc repo to download a zip ("Documentation-master") of the docs.
